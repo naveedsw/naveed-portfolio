@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naveed Zaman Khan - Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background: #f7f7f7;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1a73e8;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 34px;
+        }
+
+        header p {
+            margin: 5px 0;
+            font-size: 18px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1a73e8;
+            margin-bottom: 10px;
+        }
+
+        .skills-grid, .experience-grid, .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #f1f1f1;
+            padding: 15px 20px;
+            border-radius: 6px;
+        }
+
+        footer {
+            background: #1a73e8;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+
+        a {
+            color: #1a73e8;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-info p {
+            margin: 4px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Naveed Zaman Khan</h1>
+    <p>Full Stack Developer | Database Developer | Banking Technology Specialist</p>
+</header>
+
+<div class="container">
+
+    <!-- CONTACT SECTION -->
+    <section>
+        <h2>Contact Information</h2>
+        <div class="contact-info">
+            <p><strong>📍 Address:</strong> Bahria Orchard, Raiwind Road, Lahore</p>
+            <p><strong>📞 Phone:</strong> 0331-1169653</p>
+            <p><strong>✉️ Email:</strong> <a href="mailto:naveedsw@gmail.com">naveedsw@gmail.com</a></p>
+            <p><strong>🌐 C# Corner:</strong> <a href="https://www.c-sharpcorner.com/members/naveed-zaman">Profile Link</a></p>
+        </div>
+    </section>
+
+    <!-- PROFILE SECTION -->
+    <section>
+        <h2>Profile</h2>
+        <p>
+            A Full Stack and Database Development professional with 25 years of experience, including 16 years in 
+            the banking sector delivering enterprise technology solutions. Skilled in leading Core Banking initiatives, 
+            regulatory systems, and cross-functional technical projects. Expert in requirement gathering, WBS creation, 
+            communication planning, quality control, and risk management. Strong collaborator with hands-on experience 
+            in major banking applications including eCIB, RCM, and Core Banking integrations.
+        </p>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="card"><strong>Languages & Frameworks:</strong><br>C#, .NET, ASP.NET Core, MVC, JS, REST APIs, Identity Server, Shopify</div>
+            <div class="card"><strong>Databases:</strong><br>SQL Server, Oracle, MySQL, Firebase, SSIS</div>
+            <div class="card"><strong>Tools:</strong><br>Visual Studio, Android Studio, Adobe Photoshop, Zong APIs, Google APIs</div>
+            <div class="card"><strong>Architectures:</strong><br>Agile Scrum, SOLID Principles</div>
+            <div class="card"><strong>Applications:</strong><br>Desktop, Web, Console, Mobile</div>
+            <div class="card"><strong>Operating Systems:</strong><br>Windows Server, Windows 10</div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section>
+        <h2>Professional Experience</h2>
+
+        <div class="experience-grid">
+
+            <div class="card">
+                <h3>Team Lead / Project Manager</h3>
+                <p><strong>i3RL Private Limited</strong> (2023 – Present)</p>
+                <p>Leading development & enhancement of enterprise retail management software (The Retail Suite) with a blend of technical leadership & project management.</p>
+            </div>
+
+            <div class="card">
+                <h3>Unit Head – Credit Support Unit</h3>
+                <p><strong>MCB Bank Limited</strong> (2000 – 2023)</p>
+                <p>Led development of regulatory & internal banking systems including RCM, eCIB, and MCB360 Portal.</p>
+            </div>
+
+            <div class="card">
+                <h3>IT Coordinator & Faculty</h3>
+                <p><strong>The City School</strong> (1999 – 2000)</p>
+                <p>Taught A-Level Computing and coordinated NCC Program.</p>
+            </div>
+
+            <div class="card">
+                <h3>Computer Programmer</h3>
+                <p><strong>UNDP Project PAK/GB/021</strong> (1998 – 1999)</p>
+                <p>Developed GIS-based systems for geographic planning using ArcView & Visual FoxPro.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+        <h2>Recent Projects</h2>
+        <div class="projects-grid">
+            <div class="card">
+                <h3>Front Desk Application – Khan Lab</h3>
+                <p>Client-server application for patient registration, lab tests, receipts, & reporting.</p>
+                <p>Integrated: <strong>Zong SMS API</strong> & <strong>Google Drive API</strong>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section>
+        <h2>Publications</h2>
+        <p>Author on C# Corner, sharing articles on .NET and software development.</p>
+        <p>🔗 <a href="https://www.c-sharpcorner.com/members/naveed-zaman">View Publications</a></p>
+    </section>
+
+    <!-- AWARDS -->
+    <section>
+        <h2>Awards & Recognition</h2>
+        <ul>
+            <li>🏆 MVP – Most Valuable Professional (June 2013)</li>
+            <li>🥇 Best Author – 1st Position (May 2013)</li>
+            <li>🥉 Most Popular Author – 5th Position (June 2013)</li>
+        </ul>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+        <h2>Education</h2>
+        <p><strong>Masters in Information Technology</strong> — PIMSAT<br>GPA: 3.8</p>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section>
+        <h2>Certifications</h2>
+        <p><strong>Linux Training — RHCT & RHCE (Preparatory)</strong><br>Opentech Karachi — 2005</p>
+    </section>
+
+    <!-- PERSONAL SKILLS -->
+    <section>
+        <h2>Personal Skills</h2>
+        <ul>
+            <li>Excellent communication & interpersonal skills</li>
+            <li>Strong analytical & decision-making abilities</li>
+            <li>Leadership & mentoring experience</li>
+            <li>Highly organized, reliable, & task-focused</li>
+        </ul>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2025 Naveed Zaman Khan — Portfolio Website</p>
+</footer>
+
+</body>
+</html>
